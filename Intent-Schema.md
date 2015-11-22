@@ -4,6 +4,7 @@
     "type": "PlainText",
     "text": "bla"
   },
+  "shouldEndSession": false,
 
   "outputContent": [
     {

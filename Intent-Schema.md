@@ -37,11 +37,16 @@
     
 
   // stuff to send to other, connected devices
+  // think browser extension that's linked that could open the link
   "outputContent": [
     {
       "type": "web",
       "data": "http://example.com"
     }
-  ]
+  ],
+
+  // request metadata to be provided on the following request
+  "metadataRequest": ["geo", ...],
+
 }
 ```

@@ -46,6 +46,7 @@
   ],
 
   // request metadata to be provided on the following request
+  // Not implemented yet
   "metadataRequest": ["geo", ...],
 
 }

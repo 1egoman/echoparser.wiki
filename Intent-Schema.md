@@ -40,8 +40,15 @@
   // think browser extension that's linked that could open the link
   "outputContent": [
     {
-      "type": "web",
+      "type": "WebLink",
       "data": "http://example.com"
+    },
+    {
+      "type": "AudioAlarm",
+      "data": {
+        "triggerAt": "2015-11-29T19:18:06.467Z", // new Date().toISOString()
+        "alarmSound": "beep | ring | etc..." // we need a standard list of these TODO
+      }
     }
   ],
 

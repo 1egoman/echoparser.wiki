@@ -11,7 +11,12 @@
         "lat": 0,
         "lng": 0
       }
-    }
+    },
+
+    // capabilities of the device that is doing the query
+    capabilities: [
+      "doesLocalAlarms", // stores alarms locally
+    ],
 
   }
 }

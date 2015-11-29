@@ -15,7 +15,7 @@
 
     // capabilities of the device that is doing the query
     capabilities: [
-      "doesLocalAlarms", // stores alarms locally
+      "doesLocalAlarm", // stores alarms locally and triggers them itself
     ],
 
   }

@@ -6,6 +6,8 @@
 2. Where am i
 3. Static responses, jokes, etc
   - Jokes `S`
+  - Static responses
+    - `hello` `S`
 4. Social media
   - twitter
     - send a tweet `F`

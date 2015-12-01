@@ -49,6 +49,13 @@
         "triggerAt": "2015-11-29T19:18:06.467Z", // new Date().toISOString()
         "alarmSound": "beep | ring | etc..." // we need a standard list of these TODO
       }
+    },
+    {
+      "type": "DisplayImage",
+      "data": {
+        "src": "http://example.com/image.png",
+        "caption": "This caption is next to the image"
+      }
     }
   ],
 

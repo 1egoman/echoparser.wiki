@@ -59,6 +59,17 @@
     }
   ],
 
+  // actions that should be done by the device receiving
+  "outputActions": [
+
+    // media
+    "play",
+    "pause",
+    "stop",
+
+    // others?
+  ],
+
   // request metadata to be provided on the following request
   // Not implemented yet
   "metadataRequest": ["geo", ...],

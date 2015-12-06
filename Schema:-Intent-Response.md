@@ -72,7 +72,11 @@
 
   // request metadata to be provided on the following request
   // Not implemented yet
-  "metadataRequest": ["geo", "alarm_remaining", ...],
+  "metadataRequest": [
+    "geo",
+    "alarm_remaining", // returns a list of all alarms that have been set on the device as {triggerAt: "", alarmSound: ""}
+    ...
+  ],
 
 }
 ```
